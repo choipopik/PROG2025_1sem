@@ -1,0 +1,3 @@
+C:/Git/PROG2025_1sem/first/build/CMakeFiles/first.dir
+C:/Git/PROG2025_1sem/first/build/CMakeFiles/ALL_BUILD.dir
+C:/Git/PROG2025_1sem/first/build/CMakeFiles/ZERO_CHECK.dir
